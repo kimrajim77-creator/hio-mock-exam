@@ -1,7 +1,18 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport"
-content="width=device-width, initial-scale=1.0">
+<!DOCTYPE html>
+<html lang="en">
 
-<title>Invite Friends | Ethio Mock Exam</title><link rel="stylesheet" href="style.css"><style>
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>Invite Friends | Ethio Mock Exam</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
 
 /* =========================
    BASIC
@@ -610,169 +621,182 @@ body.animations-off *::after {
 
 }
 
-</style></head><body><script src="theme.js"></script><div class="background"><div class="blob blob1"></div>
+</style>
 
-<div class="blob blob2"></div>
+</head>
 
-<div class="blob blob3"></div>
+<body>
 
-</div><header><div class="logo">
+<script src="theme.js"></script>
 
-    <div class="logoIcon">
-        ✦
+<div class="background">
+
+    <div class="blob blob1"></div>
+
+    <div class="blob blob2"></div>
+
+    <div class="blob blob3"></div>
+
+</div>
+
+<header>
+
+    <div class="logo">
+
+        <div class="logoIcon">
+            ✦
+        </div>
+
+        Ethio Mock Exam
+
     </div>
 
-    Ethio Mock Exam
+</header>
 
-</div>
+<main>
 
-</header><main><section class="card"><div class="mascot">
-    🐼
-</div>
+<section class="card">
 
-<h1>
-    Invite Your Friend 🚀
-</h1>
+    <div class="mascot">
+        🐼
+    </div>
 
-<p class="description">
+    <h1>
+        Invite Your Friend 🚀
+    </h1>
 
-    Create a study room and invite
-    your friend to study together
-    or compete in an exciting
-    mock exam challenge.
+    <p class="description">
 
-</p>
+        Create a study room and invite
+        your friend to study together
+        or compete in an exciting
+        mock exam challenge.
 
-<div class="roomBox">
+    </p>
 
-    <div class="roomLabel">
-        YOUR INVITATION CODE
+    <div class="roomBox">
+
+        <div class="roomLabel">
+            YOUR INVITATION CODE
+        </div>
+
+        <div
+            class="roomCode"
+            id="roomCode">
+
+            Loading...
+
+        </div>
+
+    </div>
+
+    <div class="linkBox">
+
+        <input
+            class="linkInput"
+            id="inviteLink"
+            readonly
+        >
+
+        <button
+            class="copyButton"
+            onclick="copyLink()">
+
+            📋 Copy
+
+        </button>
+
+    </div>
+
+    <div class="shareTitle">
+
+        Share invitation with
+
+    </div>
+
+    <div class="shareGrid">
+
+        <button
+            class="shareButton telegram"
+            onclick="shareTelegram()">
+
+            <span class="shareIcon">
+                ✈️
+            </span>
+
+            Telegram
+
+        </button>
+
+        <button
+            class="shareButton whatsapp"
+            onclick="shareWhatsApp()">
+
+            <span class="shareIcon">
+                💬
+            </span>
+
+            WhatsApp
+
+        </button>
+
+        <button
+            class="shareButton instagram"
+            onclick="shareInstagram()">
+
+            <span class="shareIcon">
+                📸
+            </span>
+
+            Instagram
+
+        </button>
+
+        <button
+            class="shareButton facebook"
+            onclick="shareFacebook()">
+
+            <span class="shareIcon">
+                f
+            </span>
+
+            Facebook
+
+        </button>
+
+        <button
+            class="shareButton copy"
+            onclick="copyLink()">
+
+            <span class="shareIcon">
+                🔗
+            </span>
+
+            Copy Link
+
+        </button>
+
     </div>
 
     <div
-        class="roomCode"
-        id="roomCode">
-
-        Loading...
+        class="status"
+        id="status">
 
     </div>
 
-</div>
-
-<div class="linkBox">
-
-    <input
-        class="linkInput"
-        id="inviteLink"
-        readonly
-    >
-
     <button
-        class="copyButton"
-        onclick="copyLink()">
+        class="continueButton"
+        onclick="goToWaitingRoom()">
 
-        📋 Copy
+        🚀 Continue to Room
 
     </button>
 
-</div>
+</section>
 
-<div
-    class="shareTitle">
+</main>
 
-    Share invitation with
-
-</div>
-
-<div class="shareGrid">
-
-    <!-- TELEGRAM -->
-
-    <button
-        class="shareButton telegram"
-        onclick="shareTelegram()">
-
-        <span class="shareIcon">
-            ✈️
-        </span>
-
-        Telegram
-
-    </button>
-
-    <!-- WHATSAPP -->
-
-    <button
-        class="shareButton whatsapp"
-        onclick="shareWhatsApp()">
-
-        <span class="shareIcon">
-            💬
-        </span>
-
-        WhatsApp
-
-    </button>
-
-    <!-- INSTAGRAM -->
-
-    <button
-        class="shareButton instagram"
-        onclick="shareInstagram()">
-
-        <span class="shareIcon">
-            📸
-        </span>
-
-        Instagram
-
-    </button>
-
-    <!-- FACEBOOK -->
-
-    <button
-        class="shareButton facebook"
-        onclick="shareFacebook()">
-
-        <span class="shareIcon">
-            f
-        </span>
-
-        Facebook
-
-    </button>
-
-    <!-- COPY -->
-
-    <button
-        class="shareButton copy"
-        onclick="copyLink()">
-
-        <span class="shareIcon">
-            🔗
-        </span>
-
-        Copy Link
-
-    </button>
-
-</div>
-
-<div
-    class="status"
-    id="status">
-
-</div>
-
-<button
-    class="continueButton"
-    onclick="goToWaitingRoom()">
-
-    🚀 Continue to Room
-
-</button>
-
-</section></main><script>
+<script>
 
 /* =====================================================
    INVITATION CODE
@@ -807,7 +831,9 @@ if (!roomCode) {
 }
 
 
-/* SAVE CODE */
+/* =====================================================
+   SAVE CODE
+===================================================== */
 
 localStorage.setItem(
     "ethioRoomCode",
@@ -815,7 +841,9 @@ localStorage.setItem(
 );
 
 
-/* SHOW CODE */
+/* =====================================================
+   SHOW CODE
+===================================================== */
 
 document.getElementById(
     "roomCode"
@@ -824,17 +852,19 @@ document.getElementById(
 
 
 /* =====================================================
-   IMPORTANT:
-   USE YOUR REAL WEBSITE
+   INVITATION LINK
+   FIXED FOR /pages/join.html
 ===================================================== */
 
 const inviteLink =
-    "https://ethio-mock-exam.com/join.html?code="
-    +
+    window.location.origin +
+    "/pages/join.html?code=" +
     encodeURIComponent(roomCode);
 
 
-/* SHOW LINK */
+/* =====================================================
+   SHOW LINK
+===================================================== */
 
 document.getElementById(
     "inviteLink"
@@ -913,12 +943,9 @@ async function copyLink() {
 function shareTelegram() {
 
     const telegramURL =
-        "https://t.me/share/url?url="
-        +
-        encodeURIComponent(inviteLink)
-        +
-        "&text="
-        +
+        "https://t.me/share/url?url=" +
+        encodeURIComponent(inviteLink) +
+        "&text=" +
         encodeURIComponent(
             "🚀 Join me on Ethio Mock Exam!\n\n" +
             "📚 Let's study together or compete!"
@@ -937,8 +964,7 @@ function shareTelegram() {
 function shareWhatsApp() {
 
     const whatsappURL =
-        "https://wa.me/?text="
-        +
+        "https://wa.me/?text=" +
         encodeURIComponent(message);
 
     window.location.href =
@@ -954,8 +980,7 @@ function shareWhatsApp() {
 function shareFacebook() {
 
     const facebookURL =
-        "https://www.facebook.com/sharer/sharer.php?u="
-        +
+        "https://www.facebook.com/sharer/sharer.php?u=" +
         encodeURIComponent(inviteLink);
 
     window.location.href =
@@ -969,15 +994,6 @@ function shareFacebook() {
 ===================================================== */
 
 function shareInstagram() {
-
-    /*
-       Instagram does not provide a normal
-       web URL that automatically opens a
-       DM with pre-filled text.
-
-       So we copy the invitation first,
-       then open Instagram.
-    */
 
     copyLink();
 
@@ -1006,10 +1022,13 @@ function goToWaitingRoom() {
     );
 
     window.location.href =
-        "waitingroom.html?code="
-        +
+        "waitingroom.html?code=" +
         encodeURIComponent(roomCode);
 
 }
 
-</script></body></html>
+</script>
+
+</body>
+
+</html>
